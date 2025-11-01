@@ -1,0 +1,14 @@
+# Environment & config
+.env
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# VSCode settings
+.vscode/
+
+# Streamlit
+.streamlit/
